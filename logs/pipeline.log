@@ -285,3 +285,36 @@ urllib.error.HTTPError: HTTP Error 403: Forbidden
 2026-11-28 13:58:45,830 INFO Date=2026-11-28 selected=haseeb-ahmed29/SMIT-Cloud-Data-Engineering-Assignments position=86/96 new=False dry_run=False
 2026-11-28 13:58:47,195 INFO Updated README.md in haseeb-ahmed29/SMIT-Cloud-Data-Engineering-Assignments with commit b5ad29c247e74918c0f8d7a4d47b90c72a04197e
 2026-11-28 13:58:47,198 INFO Result=completed action=Updated README.md with today's maintenance record next_position=88
+2026-11-29 14:01:04,868 INFO Date=2026-11-29 selected=Humaam-04-06/Quantic_-Career_Passport- position=88/96 new=False dry_run=False
+2026-11-29 14:01:05,378 ERROR Processing failed for Humaam-04-06/Quantic_-Career_Passport-
+Traceback (most recent call last):
+  File "/home/runner/work/github-daily-pipeline/github-daily-pipeline/src/main.py", line 38, in main
+    status, action, commit_sha, push_result = process(target, dry_run, logger, client=client, run_date=run_date)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/github-daily-pipeline/github-daily-pipeline/src/processor/engine.py", line 57, in process
+    response = client.update_readme(
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/github-daily-pipeline/github-daily-pipeline/src/github_api/client.py", line 59, in update_readme
+    return self.request(f"/repos/{full_name}/contents/README.md", method="PUT", payload=payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/github-daily-pipeline/github-daily-pipeline/src/github_api/client.py", line 31, in request
+    with urlopen(request, timeout=30) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden

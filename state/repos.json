@@ -1293,17 +1293,17 @@
     {
       "default_branch": "main",
       "enabled": true,
-      "failure_count": 0,
+      "failure_count": 1,
       "full_name": "Humaam-04-06/Quantic_-Career_Passport-",
       "id": 1346988672,
       "is_new": false,
-      "last_action": "Discovered",
-      "last_error": null,
-      "last_processed_date": null,
+      "last_action": "Processing failed",
+      "last_error": "HTTP Error 403: Forbidden",
+      "last_processed_date": "2026-11-29",
       "manual_review": false,
       "name": "Quantic_-Career_Passport-",
       "queue_position": 88,
-      "status": "pending"
+      "status": "failed"
     },
     {
       "default_branch": "main",
@@ -1442,9 +1442,9 @@
     }
   ],
   "rotation": {
-    "last_repository_id": 1345102724,
-    "last_run_date": "2026-11-28",
-    "next_position": 88
+    "last_repository_id": 1346988672,
+    "last_run_date": "2026-11-29",
+    "next_position": 89
   },
   "runs": [
     {
@@ -2663,6 +2663,20 @@
       "rotation_position": 86,
       "status": "completed",
       "timestamp": "2026-11-28T13:58:47.196469+00:00",
+      "total_repositories": 96
+    },
+    {
+      "action": "Processing failed",
+      "commit_sha": null,
+      "date": "2026-11-29",
+      "error": "HTTP Error 403: Forbidden",
+      "is_new": false,
+      "next_position": 89,
+      "push_result": "not_attempted",
+      "repository": "Humaam-04-06/Quantic_-Career_Passport-",
+      "rotation_position": 88,
+      "status": "failed",
+      "timestamp": "2026-11-29T14:01:05.376680+00:00",
       "total_repositories": 96
     }
   ]

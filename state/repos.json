@@ -138,13 +138,13 @@
     {
       "default_branch": "master",
       "enabled": true,
-      "failure_count": 1,
+      "failure_count": 2,
       "full_name": "itzzrafayy/ProductApp",
       "id": 1242069804,
       "is_new": false,
       "last_action": "Processing failed",
       "last_error": "HTTP Error 403: Forbidden",
-      "last_processed_date": "2026-09-01",
+      "last_processed_date": "2026-12-21",
       "manual_review": false,
       "name": "ProductApp",
       "queue_position": 10,
@@ -1469,28 +1469,29 @@
       "name": "Dart",
       "queue_position": 99,
       "status": "pending"
+    },
+    {
+      "default_branch": "main",
+      "enabled": true,
+      "failure_count": 0,
+      "full_name": "haseeb-ahmed29/smart-inventory-order-management",
+      "id": 1504260268,
+      "is_new": true,
+      "last_action": "Discovered",
+      "last_error": null,
+      "last_processed_date": null,
+      "manual_review": false,
+      "name": "smart-inventory-order-management",
+      "queue_position": 100,
+      "status": "pending"
     }
   ],
   "rotation": {
-    "last_repository_id": 1237079054,
-    "last_run_date": "2026-12-20",
-    "next_position": 10
+    "last_repository_id": 1242069804,
+    "last_run_date": "2026-12-21",
+    "next_position": 11
   },
   "runs": [
-    {
-      "action": "Updated README.md with today's maintenance record",
-      "commit_sha": "7bb2165ab7b03624e74144b77be823749f95a5ce",
-      "date": "2026-08-29",
-      "error": null,
-      "is_new": false,
-      "next_position": 8,
-      "push_result": "pushed",
-      "repository": "haseeb-ahmed29/EmployeeDirectory",
-      "rotation_position": 7,
-      "status": "completed",
-      "timestamp": "2026-08-29T11:31:46.511541+00:00",
-      "total_repositories": 88
-    },
     {
       "action": "Updated README.md with today's maintenance record",
       "commit_sha": "e5fdbb37523bef8e0e7d8be0c7b58a88cd470557",
@@ -2876,6 +2877,20 @@
       "status": "completed",
       "timestamp": "2026-12-20T10:40:06.911525+00:00",
       "total_repositories": 98
+    },
+    {
+      "action": "Processing failed",
+      "commit_sha": null,
+      "date": "2026-12-21",
+      "error": "HTTP Error 403: Forbidden",
+      "is_new": false,
+      "next_position": 11,
+      "push_result": "not_attempted",
+      "repository": "itzzrafayy/ProductApp",
+      "rotation_position": 10,
+      "status": "failed",
+      "timestamp": "2026-12-21T12:46:35.291713+00:00",
+      "total_repositories": 99
     }
   ]
 }
